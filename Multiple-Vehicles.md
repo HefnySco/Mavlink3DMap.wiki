@@ -1,0 +1,1 @@
+Mavlink3DMap can display and track multiple SITL's vehicles.
